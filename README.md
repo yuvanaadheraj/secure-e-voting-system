@@ -263,9 +263,9 @@ Publish Results
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
-**Raveena**
+**Yuvan Aadheraj K**
 
 B.Tech Computer Science and Engineering
 
